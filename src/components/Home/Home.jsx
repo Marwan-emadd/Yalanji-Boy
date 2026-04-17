@@ -1,6 +1,11 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { motion } from "motion/react";
+import logo from "../../assets/images/4f165e16-14a3-49ce-8034-4367e4edf7ee.jpg";
+import main from "../../assets/images/main.jpg";
+import img1 from "../../assets/images/1.jpg";
+import img2 from "../../assets/images/2.jpg";
+import img3 from "../../assets/images/3.jpg";
 
 export default function Home() {
   return (
@@ -15,13 +20,13 @@ export default function Home() {
           transition={{ duration: 0.8 }}
         >
           <img
-            src="src\assets\images\4f165e16-14a3-49ce-8034-4367e4edf7ee.jpg"
+            src={logo}
             className="absolute w-16 h-16 md:w-22 md:h-22 top-6 left-4 md:top-43 md:left-20 border-4 md:border-5 border-[#e7f0d7] object-cover rounded-full transition-transform duration-300 hover:scale-110 hover:brightness-90 z-10"
             alt="Yalanji Boy Logo"
           />
 
           <img
-            src="src\assets\images/main.jpg"
+            src={main}
             alt="Yalanji Boy Hero Image"
             className="w-full h-[75vh] md:h-screen object-cover brightness-65"
           />
@@ -159,7 +164,7 @@ export default function Home() {
         >
           <div id="item1" className="w-full md:w-auto">
             <img
-              src="src\assets\images/1.jpg"
+              src={img1}
               className="w-full md:w-auto rounded-xl transition-transform duration-300 hover:scale-105"
               alt=""
             />
@@ -172,7 +177,7 @@ export default function Home() {
 
           <div id="item2" className="w-full md:w-auto">
             <img
-              src="src\assets\images/2.jpg"
+              src={img2}
               className="w-full md:w-auto rounded-xl transition-transform duration-300 hover:scale-105"
               alt=""
             />
@@ -185,7 +190,7 @@ export default function Home() {
 
           <div id="item3" className="w-full md:w-auto">
             <img
-              src="src\assets\images/3.jpg"
+              src={img3}
               className="w-full md:w-auto rounded-xl transition-transform duration-300 hover:scale-105"
               alt=""
             />

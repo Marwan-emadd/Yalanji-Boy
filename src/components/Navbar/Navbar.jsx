@@ -3,6 +3,7 @@ import Styles from "./Navbar.module.css";
 import { Link, useLocation } from "react-router-dom";
 import { useState } from "react";
 import { motion } from "motion/react";
+import logo from "../../assets/images/4f165e16-14a3-49ce-8034-4367e4edf7ee.jpg";
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -14,7 +15,7 @@ export default function Navbar() {
         <div className="logo flex items-center gap-4 cursor-pointer">
           <Link to="/">
             <img
-              src="src\assets\images/4f165e16-14a3-49ce-8034-4367e4edf7ee.jpg"
+              src={logo}
               className=" w-12 h-12 md:w-15 md:h-15 border-2 border-[#5e421f] object-cover rounded-full transition-transform duration-300 hover:scale-110 hover:brightness-90 hover:delay-30 cursor-pointer"
               alt="logo"
             ></img>
